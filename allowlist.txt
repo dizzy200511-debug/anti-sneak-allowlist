@@ -1,8 +1,10 @@
 # allowed to use the mod (one IGN per line)
 boomnodash
 Dizzy1624
-R4fu
+BurgerKingDad
 
 [hidden]
 # never shown to anyone using the mod
 Dizzy1624
+8frmFAVELA
+IsaccMC

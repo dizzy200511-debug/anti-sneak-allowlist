@@ -5,6 +5,7 @@ BurgerKingDad
 8frmFAVELA
 IsaccMC
 Toyno
+notaclownanymore
 
 [hidden]
 # never shown to anyone using the mod

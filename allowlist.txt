@@ -2,6 +2,8 @@
 boomnodash
 Dizzy1624
 BurgerKingDad
+8frmFAVELA
+IsaccMC
 
 [hidden]
 # never shown to anyone using the mod
